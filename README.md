@@ -1,8 +1,8 @@
-# Dear Diaries Initiative 💙
+# Dear Diary Initiatives Kenya 💙
 
 > **Empowering disadvantaged individuals through dignity, inclusion, and financial literacy.**
 
-A full-stack NGO website built for the **Dear Diaries Initiative** — serving women who cannot afford sanitary pads, disabled individuals who are too often overlooked, and anyone who needs practical financial education to build a better life.
+A full-stack NGO website built for **Dear Diary Initiatives Kenya** — serving women who cannot afford sanitary pads, disabled individuals who are too often overlooked, and anyone who needs practical financial education to build a better life.
 
 ---
 
@@ -75,6 +75,7 @@ NEXT_PUBLIC_SUPABASE_URL=your_supabase_project_url
 NEXT_PUBLIC_SUPABASE_ANON_KEY=your_supabase_anon_key
 NEXT_PUBLIC_PAYSTACK_PUBLIC_KEY=your_paystack_public_key
 PAYSTACK_SECRET_KEY=your_paystack_secret_key
+NEXT_PUBLIC_BASE_URL=https://your-site-address   # Paystack sends donors back here after paying
 ```
 
 ---
