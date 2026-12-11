@@ -171,7 +171,8 @@ export default function DonationModal({ isOpen, onClose, initialAmount }: Donati
                     KES {effectiveAmount.toLocaleString()} provides{' '}
                     <span className="text-terracotta-600 font-bold">{Math.floor(effectiveAmount / 50)} pads</span>{' '}
                     or{' '}
-                    <span className="text-turkana-blue font-bold">{Math.floor(effectiveAmount / 30)} meals</span>
+                    supports{' '}
+                    <span className="text-turkana-blue font-bold">{Math.floor(effectiveAmount / 30)} people</span>
                   </p>
                 </div>
               )}

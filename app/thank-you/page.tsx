@@ -67,7 +67,7 @@ function ThankYouContent() {
                 <span className="font-bold text-terracotta-600">
                   {donationData.currency} {donationData.amount?.toLocaleString()}
                 </span>{' '}
-                has been received. You are making a real difference in Turkana.
+                has been received. You are making a real difference across Kenya.
               </p>
 
               {/* Impact summary */}
@@ -80,7 +80,7 @@ function ThankYouContent() {
                 <div className="bg-turkana-blue/5 rounded-2xl p-4 border border-turkana-blue/10">
                   <Utensils className="w-6 h-6 text-turkana-blue mb-2" />
                   <div className="font-outfit font-bold text-2xl text-turkana-blue mb-0.5">{meals}</div>
-                  <div className="text-xs text-gray-500 font-inter">Meals provided</div>
+                  <div className="text-xs text-gray-500 font-inter">People supported</div>
                 </div>
               </div>
 

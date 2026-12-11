@@ -45,7 +45,7 @@ export default function AdminLoginPage() {
             <Heart className="w-8 h-8 text-white fill-white" />
           </div>
           <h1 className="font-outfit font-bold text-white text-2xl">Admin Dashboard</h1>
-          <p className="text-sand-300/70 text-sm mt-1 font-inter">Dear Diaries Initiative</p>
+          <p className="text-sand-300/70 text-sm mt-1 font-inter">Dear Diary Initiatives Kenya</p>
         </div>
 
         {/* Card */}
@@ -112,7 +112,7 @@ export default function AdminLoginPage() {
         </div>
 
         <p className="text-center text-sand-300/50 text-xs mt-6 font-inter">
-          Admin access only · Dear Diaries Initiative
+          Admin access only · Dear Diary Initiatives Kenya
         </p>
       </div>
     </main>

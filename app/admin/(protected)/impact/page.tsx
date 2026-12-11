@@ -89,7 +89,7 @@ export default function ImpactSettingsPage() {
                 return (
                   <p key={s.id} className="text-sm font-inter text-gray-600">
                     → <span className="font-semibold text-terracotta-600">{count}</span>{' '}
-                    {s.setting_name.includes('pad') ? 'reusable pads' : 'madrasa meals'} @ KES {rate} each
+                    {s.setting_name.includes('pad') ? 'reusable pads' : 'people supported'} @ KES {rate} each
                   </p>
                 )
               })}
