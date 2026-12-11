@@ -12,7 +12,7 @@ const navLinks = [
   { href: '/', label: 'Home' },
   { href: '/#mission', label: 'Our Mission' },
   { href: '/financial-literacy', label: 'Financial Hub' },
-  { href: '/#about', label: 'About' },
+  { href: '/#founder', label: 'About' },
 ]
 
 export default function Navbar({ onDonateClick }: NavbarProps) {

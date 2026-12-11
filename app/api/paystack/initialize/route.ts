@@ -10,7 +10,7 @@ export async function POST(req: NextRequest) {
     }
 
     // Generate a unique reference
-    const reference = `THF-${Date.now()}-${Math.random().toString(36).substring(2, 9).toUpperCase()}`
+    const reference = `DDI-${Date.now()}-${Math.random().toString(36).substring(2, 9).toUpperCase()}`
 
     const result = await initializePayment(email, amount, reference)
 

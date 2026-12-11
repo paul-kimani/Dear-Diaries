@@ -14,6 +14,7 @@ const slides = [
     subtext: 'Dear Diary Initiatives Kenya has been empowering people living with disabilities since 2011 — providing wheelchairs, advocating for rights, and building a society where every person is seen, heard, and valued.',
     cta: 'Support the Cause',
     ctaSecondary: 'Our Story',
+    ctaSecondaryHref: '#founder',
   },
   {
     id: 2,
@@ -23,6 +24,7 @@ const slides = [
     subtext: 'We distribute reusable sanitary pads to women and girls across Kenya — from Takaungu to Voi to Chanagande — keeping girls in school and giving every woman the dignity she deserves.',
     cta: 'Fund Dignity',
     ctaSecondary: 'Learn More',
+    ctaSecondaryHref: '#mission',
   },
   {
     id: 3,
@@ -32,6 +34,7 @@ const slides = [
     subtext: 'Through sewing machines, business support, and financial skills — we help women build economic independence and reshape their futures on their own terms.',
     cta: 'Empower a Woman',
     ctaSecondary: 'Our Mission',
+    ctaSecondaryHref: '#mission',
   },
 ]
 
@@ -115,9 +118,9 @@ export default function HeroCarousel({ onDonateClick }: HeroCarouselProps) {
                       >
                         {slide.cta}
                       </button>
-                      <button className="btn-secondary border-white/70 text-white hover:bg-white/10 hover:border-white text-base px-8 py-4">
+                      <a href={slide.ctaSecondaryHref} className="btn-secondary border-white/70 text-white hover:bg-white/10 hover:border-white text-base px-8 py-4">
                         {slide.ctaSecondary}
-                      </button>
+                      </a>
                     </div>
                   </div>
                 </div>
