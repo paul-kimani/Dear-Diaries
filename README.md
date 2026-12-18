@@ -68,7 +68,7 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 
 ## 🔐 Environment Variables
 
-Create a `.env.local` file with the following (never commit this file):
+Create a `.env.local` file with the following (never commit this file). On Vercel, add the same variables under Project Settings → Environment Variables:
 
 ```env
 NEXT_PUBLIC_SUPABASE_URL=your_supabase_project_url
