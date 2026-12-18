@@ -150,7 +150,7 @@ export default function DonationModal({ isOpen, onClose, initialAmount }: Donati
               </div>
 
               <div className="relative mb-5">
-                <span className="absolute left-3 top-1/2 -translate-y-1/2 text-gray-400 font-outlet font-semibold text-sm">KES</span>
+                <span className="absolute left-3 top-1/2 -translate-y-1/2 text-gray-400 font-outfit font-semibold text-sm">KES</span>
                 <input
                   id="modal-custom-amount"
                   type="number"
@@ -171,7 +171,8 @@ export default function DonationModal({ isOpen, onClose, initialAmount }: Donati
                     KES {effectiveAmount.toLocaleString()} provides{' '}
                     <span className="text-terracotta-600 font-bold">{Math.floor(effectiveAmount / 50)} pads</span>{' '}
                     or{' '}
-                    <span className="text-turkana-blue font-bold">{Math.floor(effectiveAmount / 30)} meals</span>
+                    supports{' '}
+                    <span className="text-turkana-blue font-bold">{Math.floor(effectiveAmount / 30)} people</span>
                   </p>
                 </div>
               )}

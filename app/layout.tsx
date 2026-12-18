@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   keywords: ['NGO', 'Kenya', 'disability', 'period poverty', 'women empowerment', 'Mombasa', 'Nafisa Khanbhai', 'CBO', 'sanitary pads', 'wheelchair'],
   openGraph: {
     title: 'Dear Diary Initiatives Kenya',
-    description: 'Empowering communities through meals and dignity in the Turkana region.',
+    description: 'Advocating for people with disabilities, fighting period poverty and empowering women across Kenya.',
     type: 'website',
   },
 }

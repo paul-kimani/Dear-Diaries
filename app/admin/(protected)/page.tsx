@@ -32,7 +32,7 @@ export default async function AdminDashboardPage() {
     { label: 'Total Raised', value: `KES ${grandTotal.toLocaleString()}`, icon: DollarSign, color: 'text-green-600', bg: 'bg-green-50', border: 'border-green-100' },
     { label: 'Successful Donations', value: totalDonations?.toLocaleString() || '0', icon: Users, color: 'text-turkana-blue', bg: 'bg-turkana-blue/5', border: 'border-turkana-blue/10' },
     { label: 'Pads Funded', value: totalPads.toLocaleString(), icon: Heart, color: 'text-terracotta-600', bg: 'bg-terracotta-50', border: 'border-terracotta-100' },
-    { label: 'Meals Provided', value: totalMeals.toLocaleString(), icon: Utensils, color: 'text-amber-600', bg: 'bg-amber-50', border: 'border-amber-100' },
+    { label: 'People Supported', value: totalMeals.toLocaleString(), icon: Utensils, color: 'text-amber-600', bg: 'bg-amber-50', border: 'border-amber-100' },
   ]
 
   return (

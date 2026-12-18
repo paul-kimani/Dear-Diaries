@@ -2,7 +2,7 @@ import { createClient } from '@/lib/supabase/server'
 import FinancialLiteracyClient from './client'
 
 export const metadata = {
-  title: 'Financial Literacy Hub | Dear Diaries Initiative',
+  title: 'Financial Literacy Hub | Dear Diary Initiatives Kenya',
   description: 'Free financial education resources for everyone — learn to budget smarter, save better, and build a more secure future. Curated by Paul Mwaniki Kimani.',
 }
 
